@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Voter Eligibility Check</title>
+ <style>
+ body { font-family: Arial, sans-serif; margin: 20px; }
+ table { border-collapse: collapse; width: 50%; margin-top: 20px; }
+ th, td { border: 1px solid black; padding: 8px; text-align: center; }
+ th { background-color: #f2f2f2; }
+ </style>
+ <script>
+ function checkVoter() {
+ // Taking input using prompt()
+ let name = prompt("Enter your name:");
+ let age = prompt("Enter your age:");
+ // Convert age to number
+ age = parseInt(age);
+ // Check eligibility
+ let eligibility = (age >= 18) ? "Can Vote" : "Cannot Vote";
+ // Display result in table
+ document.getElementById("result").innerHTML = `
+ <table>
+ <tr>
+ <th>Name</th>
+ <th>Age</th>
+ <th>Eligibility</th>
+ </tr>
+ <tr>
+ <td>${name}</td>
+ <td>${age}</td>
+ <td>${eligibility}</td>
+ </tr>
+ </table>
+ `;
+ }
+
+ function takeInputField() {
+ let value = document.getElementById("txtInput").value;
+ document.getElementById("output").innerHTML =
+ "You entered using input field: " + value;
+ }
+    </script>
+</head>
+<body>  
+ <h1>Voter Eligibility Check</h1>
+ <button onclick="checkVoter()">Check Voter Eligibility</button>
+ <div id="result"></div>
+
+ <h2>Input Field Example</h2>
+ <input type="text" id="txtInput" placeholder="Type something...">
+ <button onclick="takeInputField()">Submit</button>
+ <p id="output"></p>

@@ -1,0 +1,192 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0 0 40px 0;
+    color: #222;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    color: #2a3d66;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+/* Paragraphs and text types */
+p, pre, dl, ul, ol, table {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 800px;
+}
+
+pre {
+    background: #e9ecef;
+    padding: 16px;
+    border-radius: 6px;
+    font-size: 1rem;
+    overflow-x: auto;
+
+}
+
+b, strong {
+    color: #1a237e;
+}
+
+i, em {
+    color: #6a1b9a;
+}
+
+u {
+    text-decoration: underline;
+    color: #00897b;
+}
+
+del {
+    color: #b71c1c;
+}
+
+big {
+    font-size: 1.3em;
+}
+
+small {
+    font-size: 0.85em;
+    color: #555;
+}
+
+sub {
+    font-size: 0.8em;
+    vertical-align: sub;
+}
+
+tt {
+    font-family: 'Fira Mono', 'Consolas', monospace;
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+/* Links and buttons */
+a {
+    color: #1976d2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    button {
+    padding: 15px 30px;
+    display: block;           /* Change from inline-block to block */
+    margin: 20px auto;        /* This will center the button horizontally */
+    border: none;
+    border-radius: 4px;
+    background: blue;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(25, 118, 210, 0.08);
+    transition: background 0.2s, color 0.2s;
+}
+}
+
+button:hover {
+    background: #1976d2;
+    color: #fff;
+}
+
+/* Images and media */
+img, video, audio {
+    display: block;
+    margin: 16px auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+video {
+    background: #000;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 40px;
+    margin-bottom: 18px;
+}
+
+ul ul, ol ol, ul ol, ol ul {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Description list */
+dl {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 24px;
+    margin-bottom: 8px;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin-top: 24px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+th, td {
+    border: 1px solid #bdbdbd;
+    padding: 10px 16px;
+    text-align: center;
+}
+
+th {
+    background: #b3e5fc;
+    color: #222;
+}
+
+tr:nth-child(even) {
+    background: #e3f2fd;
+}
+
+tr:nth-child(odd) {
+    background: #f9f9f9;
+}
+
+/* Horizontal rule */
+hr {
+    border: none;
+    border-top: 2px solid #90caf9;
+    margin: 32px auto;
+    width: 80%;
+}

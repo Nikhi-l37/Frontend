@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Window Object Example</title>
+</head>
+<body>
+  <h2>Window Object Demo</h2>
+  <button onclick="showProperties()">Show Window Info</button>
+  <button onclick="openNewWindow()">Open New Window</button>
+  <button onclick="closeNewWindow()">Close New Window</button>
+
+  
+  <p id="output"></p>
+
+  <script>
+    let newWin;
+
+    function showProperties() {
+      let info = `
+        Inner Width: ${window.innerWidth}px<br>
+        Inner Height: ${window.innerHeight}px<br>
+        Screen Width: ${window.screen.width}px<br>
+        Location: ${window.location.href}<br>
+        Browser: ${window.navigator.userAgent}
+      `;
+      document.getElementById("output").innerHTML = info;
+    }
+
+    function openNewWindow() {
+      newWin = window.open("https://www.example.com", "_blank", "width=400,height=300");
+    }
+
+    function closeNewWindow() {
+      if (newWin) newWin.close();
+      else alert("No window is open!");
+    }
+
+
+
+  </script>
+</body>
+</html>

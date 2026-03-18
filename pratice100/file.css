@@ -1,0 +1,86 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center the form on the page */
+form {
+    background:white;
+    max-width: 300px;
+    margin: 40px auto;
+    padding: 12px 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+/* Label styling */
+label {
+    font-weight: 500;
+    margin-top: 3px;
+    margin-bottom: 6px;
+    color: blue ;
+    ;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"] {
+    padding: 11px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.9s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: black;
+    outline: none;
+}
+
+/* Button styling */
+button[type="submit"] {
+    background: #0078d7;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.error-msg {
+  color: red;
+  font-size: 0.8em;
+  margin-bottom: 10px;
+  display: block;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+    
+
+button[type="submit"]:hover 
+{
+   background-color: pink;
+}
+

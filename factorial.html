@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<script>
+
+    function fatorial(){
+    let num = prompt("Enter a nuber:");
+    num = parseInt(num);
+    let fact = 1;
+
+    for(let i=1;i<=num;i++){
+
+        fact = fact * i;
+    }
+
+    document.getElementById("result").innerHTML = "factorail of num is " + " " +fact;
+    }
+
+    
+    function fibonnaci(){
+
+        let n = prompt("Enter a number:");
+        n = parseInt(n);
+        let a =0 ,b = 1,result1 = "";
+
+        for(let i=1;i<=n;i++){
+           
+            result1 += a + " ";
+            let c = a+b;
+            a = b;
+            b = c;
+        }
+            document.getElementById("result1").innerHTML = result1;
+
+    }   
+    
+    function prime(){
+
+        let num = prompt("Enter a numer:");
+        let count = 0;
+        num = parseInt(num);
+
+        for(let i = 2;i<=num/2;i++){
+
+            if(num % i == 0){
+                count++;
+                break;
+            }   
+        }
+        if( count > 0){
+            document.getElementById("result2").innerHTML = "not a prime number";
+        }else{
+            document.getElementById("result2").innerHTML = "prime number";
+        }
+
+    }
+
+    function palindrome(){
+
+        let num = prompt("Enter a number:");
+        num = parseInt(num);
+
+        let rev = 0, temp = num;
+
+        while(num > 0){
+            let digit = num %10;
+            rev = rev*10 + digit;
+            num = Math.floor(num/10);
+        }
+
+        if( temp == rev){
+document.getElementById("result4").innerHTML = "panlindrne number";
+        }
+        else{
+            document.getElementById("result4").innerHTML = "not a panlindrome number";  
+        }
+    }
+
+    function Armstrong(){
+        let  num = prompt("Enter a number:");
+        num = parseInt(num);
+        let original = num;
+        let sum = 0;
+        let count = String(num).length;
+
+        while(num>0){
+            let digit = num % 10;
+            sum +=Math.pow(digit,count);
+            num = Math.floor(num/10);
+        }
+
+        if( sum == original){
+            document.getElementById("result3").innerHTML = "Armstrong number";
+        }
+        else{
+            document.getElementById("result3").innerHTML = "not a Armstrong number";  
+        }   
+
+    }
+
+</script>
+<body>
+    <h2> Factorail of a number is :</h2>
+    <button onclick="fatorial()"> click to get factorail number: </button>
+    <p id="result"> </p>
+
+      <h2> fibonacii of a number is :</h2>
+    <button onclick="fibonnaci()"> click to get fibonnaci number: </button>
+    <p id="result1"> </p>
+
+    <h2> prime of a number is :</h2>
+    <button onclick="prime()"> click to get prime number: </button>
+    <p id="result2"> </p>
+
+    <h2> plindrome of a number is :</h2>
+    <button onclick="palindrome()"> click to get palindrome number: </button>
+    <p id="result4"> </p>
+    
+     <h2> Armstrong of a number is :</h2>
+    <button onclick="Armstrong()"> click to get Armstrong number: </button>
+    <p id="result3"> </p>
+
+</body>
+</html>

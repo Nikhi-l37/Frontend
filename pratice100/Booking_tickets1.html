@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Band Website</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; }
+
+    .nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .logo {
+      color: white;
+      font-weight: bold;
+      font-size: 1.2em;
+      letter-spacing: 2px;
+    }
+    .menu-btn {
+      display: none;
+      font-size: 2em;
+      color: white;
+      cursor: pointer;
+      margin-left: 20px;
+      background: none;
+      border: none;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+    }
+    .nav-link, .nav-link1 > a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background 0.3s;
+      cursor: pointer;
+      font-size: 1em;
+      display: inline-block;
+    }
+    .nav-link:hover, .nav-link1 > a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    /* Dropdown for "Members" under BAND */
+    .nav-link1 {
+      position: relative;
+    }
+    .dropdown1 {
+      display: none;
+      position: absolute;
+      top: 38px;
+      left: 0;
+      background: #222;
+      flex-direction: column;
+      min-width: 120px;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      z-index: 10;
+    }
+    .dropdown1 a {
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: 0.95em;
+    }
+    .dropdown1 a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .nav-link1:hover .dropdown1 {
+      display: flex;
+    }
+    /* Dropdown for "MORE" */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 38px;
+      right: 0;
+      background: #222;
+      flex-direction: column;
+      min-width: 140px;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      z-index: 10;
+    }
+    .dropdown-content a {
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: 0.95em;
+    }
+    .dropdown-content a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .dropdown:hover .dropdown-content {
+      display: flex;
+    }
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      .menu-btn { display: block; }
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #000;
+        position: absolute;
+        top: 50px;
+        right: 20px;
+        width: 180px;
+        border-radius: 4px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        padding: 12px 0;
+      }
+      .nav-links.show { display: flex; }
+      .dropdown1, .dropdown-content {
+        position: relative;
+        top: 0;
+        left: 0;
+        right: 0;
+        min-width: 100%;
+        box-shadow: none;
+      }
+    }
+
+    /* Spacer for fixed nav */
+    .spacer { height: 60px; }
+
+    /* Slider styles */
+    .slider {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      margin: 60px auto 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      background: #222;
+    }
+    .slide {
+      display: none;
+      position: relative;
+    }
+    .slide img {
+      display: block;
+      width: 90%;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    }
+    .caption {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      text-align: center;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 24px;
+      border-radius: 8px;
+      width: 80%;
+      max-width: 500px;
+    }
+    @media (max-width: 600px) {
+      .slider { width: 100%; margin-top: 70px; }
+      .slide img { width: 100%; }
+      .caption { font-size: 0.95em; padding: 8px 10px; }
+      .spacer { height: 70px; }
+    }
+  </style>
+</head> 
+<body>
+
+  <nav class="nav">
+    <div class="logo">BAND</div>
+    <button class="menu-btn" id="menu-btn" aria-label="Open navigation">&#9776;</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#" class="nav-link">HOME</a>
+
+
+      <div class="nav-link1">
+
+        <a href="#band" class="nav-link">BAND</a>
+
+        <div class="dropdown1">
+          <a href="#" class="nav-link">Members 1</a>
+          <a href="#" class="nav-link">Members 2</a>
+          <a href="#" class="nav-link">Members 3</a>
+        </div>
+      </div>
+
+      
+      <a href="#tour" class="nav-link">TOUR</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+      <div class="dropdown">
+        <div class="nav-link">MORE &#9662;</div>
+        <div class="dropdown-content">
+          <a href="#" class="nav-link">Merchandise</a>
+          <a href="#" class="nav-link">Extras</a>
+          <a href="#" class="nav-link">Media</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="spacer"></div>
+     
+  <div class="slider">
+    <div class="slide">
+      <img src="Images/NewyorkImage.jpg" alt="New York image">
+      <div class="caption">
+        <h1>New York</h1>
+        <p>We had the best time playing at Venice Beach!</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="Images/paris_image.jpg" alt="Paris image">
+      <div class="caption">
+        <h1>Paris</h1>
+        <p>The atmosphere in Paris is amazing.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="Images/san_francisco.jpg" alt="San Francisco image">
+      <div class="caption">
+        <h1>San Francisco</h1>
+        <p>Thank you, San Francisco - a night we won't forget.</p>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const navLinks = document.getElementById('nav-links');
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    // Simple slider
+    let slideIndex = 0;
+    carousel();
+    function carousel() {
+      let slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1; }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(carousel, 4000); // Change image every 4 seconds
+    }
+  </script>
+
+</body>
+</html>

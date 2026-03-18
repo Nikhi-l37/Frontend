@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Services</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Body Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #ffffff;
+            /* Vibrant geometric background */
+            background: linear-gradient(45deg, #023e8a, #0077b6, #0096c7, #00b4d8, #48cae4, #90e0ef, #ade8f4, #caf0f8);
+            background-size: 400% 400%;
+            animation: gradientAnimation 15s ease infinite;
+        }
+
+        /* Background animation */
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Main container for the section */
+        .services-section {
+            text-align: center;
+            padding: 4rem 2rem;
+            border-radius: 1.5rem;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 1000px;
+            width: 90%;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Heading Style */
+        .services-section h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        /* Paragraph Placeholder Style */
+        .services-section p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+            min-height: 40px; /* Space for content */
+        }
+
+        /* Button Container */
+        .button-container {
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* General Button Styles */
+        .btn {
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        /* Specific Button Styles */
+        .btn-primary {
+            background-color: #ffffff;
+            color: #0077b6;
+        }
+        .btn-primary:hover {
+            background-color: #e6e6e6;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+        }
+        .btn-secondary:hover {
+            background-color: #ffffff;
+            color: #0077b6;
+            transform: translateY(-2px);
+        }
+
+        /* Card Container */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Card Styles */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 2rem 1rem;
+            border-radius: 1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Icon Styles */
+        .card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .icon-simple { color: #0077b6; }
+        .icon-coding { color: #d00000; }
+        .icon-sites { color: #008000; }
+        .icon-gifts { color: #ffbf00; }
+
+        /* Card Label Styles */
+        .card .label {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .services-section h1 {
+                font-size: 2.5rem;
+            }
+            .card-container {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+        }
+        @media (max-width: 480px) {
+            .services-section {
+                padding: 2rem 1.5rem;
+            }
+            .button-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="services-section">
+        <h1>Design Services</h1>
+        <p> You can add your paragraph text here.You can add your paragraph text here.You can add your paragraph text here.You can add your paragraph text here </p>
+        <div class="button-container">
+            <button class="btn btn-primary">About Us</button>
+            <button class="btn btn-secondary">Our Works</button>
+        </div>
+        <div class="card-container">
+            <div class="card">
+                <div class="icon icon-simple">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <div class="label">SIMPLE</div>
+            </div>
+            <div class="card">
+                <div class="icon icon-coding">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="label">NO CODING</div>
+            </div>
+            <div class="card">
+                <div class="icon icon-sites">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="label">500+ SITES</div>
+            </div>
+            <div class="card">
+                <div class="icon icon-gifts">
+                    <i class="fas fa-gift"></i>
+                </div>
+                <div class="label">GIFTS</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

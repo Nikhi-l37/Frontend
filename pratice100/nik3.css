@@ -1,0 +1,17 @@
+.nik3
+{
+ 
+
+    background-image: url('Nikhil.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    width: 80%;
+    height: 350px;
+    margin: 20px auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-end;   /* Align to bottom */
+    padding: 24px;
+}

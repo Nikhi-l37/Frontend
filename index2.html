@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document Object Example</title>
+</head>
+<body>
+  <h2 id="heading">Welcome to Document Object Demo</h2>
+  <p id="para">This is a sample paragraph.</p>
+  <button onclick="changeContent()">Change Content</button>
+  <button onclick="showInfo()">Show Document Info</button>
+  <p id="output"></p>
+
+  <script>
+    function changeContent() {
+      document.getElementById("heading").innerHTML = "Heading Changed!";
+      document.getElementById("para").innerHTML = "Paragraph text updated!";
+    }
+
+    function showInfo() {
+      let info = `
+        <b>Document Title:</b> ${document.title}<br>
+        <b>URL:</b> ${document.URL}<br>
+        <b>Last Modified:</b> ${document.lastModified}<br>
+        <b>Number of Links:</b> ${document.links.length}<br>
+      `;
+      document.getElementById("output").innerHTML = info;
+    }
+  </script>
+</body>
+</html>

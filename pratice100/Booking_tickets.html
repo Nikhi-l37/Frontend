@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Band Website</title>
+  <link rel="stylesheet" href="Booking_tickets.css">
+</head>
+<body>
+
+  <div class="nav">
+    
+    <div class="logo">BAND</div>
+    <div class="menu-btn" id="menu-btn">&#9776;</div>
+
+    <div class="nav-links" id="nav-links">
+
+      <a href="#" class="nav-link">HOME</a>
+
+      <div class="nav-link1"> 
+      <a href="#band" class="nav-link">BAND</a>
+
+      <div class = "dropdown1">
+        <a href="#" class="nav-link">Members</a>
+        <a href="#" class="nav-link">Members</a>
+        <a href="#" class="nav-link">Members</a>
+      </div>
+
+      </div>
+
+      <a href="#tour" class="nav-link">TOUR</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+     
+      <div class="dropdown">
+        <div class="nav-link">MORE &#9662;</div>
+        <div class="dropdown-content">
+          <a href="#" class="nav-link">Merchandise</a>
+          <a href="#" class="nav-link">Extras</a>
+          <a href="#" class="nav-link">Media</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="space"></div>
+     
+  <div class="slider">
+
+    <div class="slide">
+      <img src="Images/NewyorkImage.jpg" alt= "new york image" >
+      <div class="caption">
+        <h1> New York</h1>
+        <p>We had the best time playing at Venice Beach!</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="Images/paris_image.jpg" alt= "paris image">
+      <div class="caption">
+        <h1> Los Angels</h1>
+        <p>The atmosphere in New York is amazing.</p>
+      </div>
+    </div>
+
+     <div class="slide">
+      <img src="Images/san_francisco.jpg" alt="San Francisco image">
+      <div class="caption">
+        <h1>Chicago</h1>
+        <p>Thank you, Chicago - a night we won't forget.</p>
+      </div>
+      </div>
+    </div>
+
+     <section id="band" class="band" >
+
+    <div class="band_container">
+
+      <div class="band_data">
+        <h2 class="band_title">The Band</h2>
+        <p class="band_subtitle"><i>We love music</i></p>
+        <p class="band_info">We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+
+    <div class="image_section">
+
+    <div class="img_member">
+      <h2>Nikhil</h2>
+      <img src="Images/boy_image1.jpg" alt="membername">
+    </div>
+
+    <div class="img_member">
+      <h2>Jeevan</h2>
+      <img src="Images/boy_image2.jpg" alt="membername">
+    </div>
+
+    <div class="img_member">
+      <h2>Lokesh</h2>
+      <img src="Images/boy_image3.jpg" alt="membername">
+    </div>
+    </div>
+    </div>
+
+   </section>
+
+   <section id="tour" class="tour">
+
+    <h2 class="tour-title"> Tour Dates </h2>
+    <p class="sub-title"> <i> Remember to book your tickets </i></p>
+
+    <ul class="months-availabilty">
+
+      <li> September<span class="sold-out"> Sold out </span></li>
+      <li> October<span class="sold-out"> Sold out </span></li>
+      <li> November <span class="avilable"> 3 </span></li>
+
+    </ul>
+
+    <div class="tour-cards">
+
+
+      <div class="tour-card">
+
+        <img src="Images/paris_image.jpg" alt="Los Angles image">
+
+        <div class="tour-card-content">
+           <h3> New York </h3>
+           <p class="tour-date">Fri 27 Nov 2016</p>
+           <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+           <button class="tour-button">Buy Tickets </button>
+        </div>
+
+      </div>
+
+      <div class="tour-card">
+        <img src="Images/Newyorkimage.jpg" alt="Chicago image">
+
+        <div class="tour-card-content">
+
+          <h3> chicago </h3>
+          <p class="tour-date">  Sat 28 Nov 2016 </p>
+          <p> Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+          <button class="tour-button">But Tickets</button>
+
+        </div>
+      </div>
+
+   
+
+         <div class="tour-card">
+
+        <img src="Images/san_francisco.jpg" alt = " San Francisco image">
+
+        <div class="tour-card-content">
+
+          <h3> San Francisco </h3>
+          <p class="tour-date">  Sat 28 Nov 2016 </p>
+          <p> Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+          <button class="tour-button">But Tickets</button>
+
+        </div>
+      </div>
+
+
+
+    </div>
+
+   </section>
+
+          
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const navLinks = document.getElementById('nav-links');
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+
+    let slideIndex = 0;
+carousel();
+
+function carousel() {
+    let slides = document.getElementsByClassName("slide");
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) { slideIndex = 1; }
+    slides[slideIndex - 1].style.display = "block";
+    setTimeout(carousel, 4000); // Change image every 4 seconds
+}
+
+  </script>
+
+
+</body>
+</html> 

@@ -1,0 +1,98 @@
+body {
+    background-color: aqua;
+    color: black;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    margin: 0;
+    font-size: 16px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+    font-size: 2.5em;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+    color: darkgreen;
+    font-size: 18px;
+}
+
+a {
+    color: #cc0000;
+    text-decoration: none;
+}
+
+img {
+    max-width: 200px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+h2#projects-title {
+    color: #005580;
+    text-align: left;
+    margin-top: 30px;
+    font-size: 2em;
+    text-decoration: underline;
+}
+
+#projects-desc {
+    background-color: #e0f7fa;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    margin-bottom: 70px;
+    display: none; /* Hidden initially */
+}
+
+a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background-color: #181818;
+    color: #f1f1f1;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode ul,
+.dark-mode p,
+.dark-mode a {
+    color: #f1f1f1;
+}
+
+.dark-mode #projects-desc {
+    background-color: #222831;
+    color: #f1f1f1;
+}
+
+.dark-mode a {
+    color: #66ccff;
+}
+
+.dark-mode a:hover {
+    color: #ffcc00;
+}
+
+details{
+    background-color: #cc0000
+    color:white;
+    padding:10px;
+    boreder-radius : 5px;
+    margin: 10px;
+}
+
+.dark
+{
+    background-color: black;
+    color: white;
+    ;
+
+}

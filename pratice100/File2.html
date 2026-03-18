@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="file.css">
+    <style>
+        input:invalid {
+  border-color: red;
+}
+      .error-msg {
+        color: #d32f2f;
+        font-size: 0.95em;
+        margin-bottom: 8px;
+        display: block;
+      }
+    </style>
+</head>
+<body>
+
+    <h1>Contact Us</h1>
+
+    <form id="contactForm" novalidate>
+      <label for="username">Enter your name:</label>
+      <input type="text" id="username" name="username" required>
+      <small id="nameError" class="error-msg"></small>
+
+      <label for="email">Enter your email:</label>
+      <input type="email" id="email" name="email" required>
+      <small id="emailError" class="error-msg"></small>
+
+      <label for="message">Give Feedback:</label>
+      <textarea id="message" name="message" rows="3" required></textarea>
+      <small id="messageError" class="error-msg"></small>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        
+      document.getElementById("contactForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        let isValid = true;
+
+        const name = document.getElementById("username").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        // Reset errors
+        document.getElementById("nameError").textContent = "";
+        document.getElementById("emailError").textContent = "";
+        document.getElementById("messageError").textContent = "";
+
+        if (name === "") {
+          document.getElementById("nameError").textContent = "Name is required";
+          isValid = false;
+        }
+        if (email === "") {
+          document.getElementById("emailError").textContent = "Email is required";
+          isValid = false;
+        }
+        if (message === "") {
+          document.getElementById("messageError").textContent = "Feedback is required";
+          isValid = false;
+        }
+
+        if (isValid) {
+          alert(`Thanks ${name}! Your feedback is submitted.`);
+          event.target.reset();
+        }
+      });
+    </script>
+
+</body>
+</html>

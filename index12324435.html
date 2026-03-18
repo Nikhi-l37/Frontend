@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> these is even odd program</h1>
+    <script>
+        function checkEvenOdd() {
+            let number = prompt("Enter a number:");
+            number = parseInt(number);
+            let result = (number % 2 === 0) ? "Even" : "Odd";
+            document.getElementById("result").innerHTML = 
+                `<h2>The number ${number} is ${result}.</h2>`;
+        }
+    
+</body>
+</html>

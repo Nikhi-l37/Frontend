@@ -1,0 +1,160 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nikhil's Practice Header</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+         :root {
+            --primary-color: #9ed219;    /* Green */
+            --secondary-color: #d2196c;  /* Pink */
+            --text-color: #222;          /* Dark */
+            --background-color: #f9f9f9; /* Light gray */
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background : var(--background-color);
+        }
+
+
+        header {
+
+            background-color: white;
+            position: sticky;
+            top:0;
+            z-index: 100;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+            margin-top: 20px;
+
+        }
+
+        .container {
+            display : flex;
+            justify-content: space-between;
+            align-items : center;
+            padding : 12px 24px ;
+            margin : 0 auto ;
+            max-width:1200px;
+        }
+
+        .html-title {
+            color: var(--primary-color);
+            font-size: 1.5em;
+            font-weight:bold;
+        }
+
+        .navigation a {
+            margin-left: 16px;
+            text-decoration: none;
+            color : var(--text-color);
+            font-weight: 500;
+            transition : color 0.2s , transform 0.2s;
+        }
+
+        .navigation a:hover {
+            color:var(--primary-color);
+            transform: scale(1.05);
+        }
+
+        .cta-button {
+           background: var(--primary-color);
+            color:white;
+            padding: 8px 16px;
+            border-radius : 3px;
+            text-decoration:none;
+            font-weight:500;
+            transition : background 0.3s , transform 0.2s;
+            margin-left:16px;
+                }
+
+                .cta-button:hover {
+                    background-color: #9ed219;
+                    transform : scale(1.05);
+                }
+
+                .profile-photo {
+                    border-radius : 60%;
+                    width: 50px;
+                    height:50px;
+                    object-fit:cover;
+                    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.583);
+                    margin-left: 16px;
+                }
+
+                .hamburger {
+                    display : none;
+                    font-size: 1.5em;
+                    cursor : pointer;
+                    color : var(--text-color)
+                }
+
+                @media (max-width: 768px){
+                    .navigation {
+                        display : none;
+                        flex-direction: column;
+                        background:white;
+                        position:absolute;
+                        top:60px;
+                        right : 24px;
+                        padding : 16px;
+                        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+                    }
+                    .navigation.active{
+                        display: flex;
+                    }
+
+                
+                    .hamburger {
+                        display: block;
+                    }
+                    
+                    .cta-button {
+                        display: none;
+                    }
+                }
+
+                </style>
+
+   
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+
+                <div class="html-title"> Nikhil's site </div>
+
+                <nav class="navigation">
+                    <a href='#'>Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Projects</a>
+                    <a href="#">Contact</a>
+                </nav>
+
+                <a href="#" class="cta-button">Contact Me </a>
+
+                <div class="hamburger">☰  nik </div>
+
+                <img src="Nikhil.jpg" alt="Nikhil's profile phote" class="profile-photo">
+
+            </div>
+        </header>
+
+        <main>
+ 
+    <i class="fa-solid fa-house"></i>
+
+    </main>
+        </body>
+
+         </style>
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+    document.querySelector('.navigation').classList.toggle('active')});
+
+    </script>
+
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Form with Validation</title>
+  <style>
+    form {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    small {
+      color: red;
+      display: block;
+      margin-top: 3px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      width: 100%;
+      background-color: #005580;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0077b6;
+    }
+  </style>
+</head>
+<body>
+
+  <form id="contactForm">
+    <h2>Contact Us</h2>
+
+    <label for="username">Enter your name:</label>
+    <input type="text" id="username" name="username" />
+    <small id="nameError"></small>
+
+    <label for="email">Enter your email:</label>
+    <input type="email" id="email" name="email" />
+    <small id="emailError"></small>
+
+    <label for="message">Give Feedback:</label>
+    <input type="text" id="message" name="message" />
+    <small id="messageError"></small>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      let isValid = true;
+
+      const name = document.getElementById("username").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      // Clear previous errors
+      document.getElementById("nameError").textContent = "";
+      document.getElementById("emailError").textContent = "";
+      document.getElementById("messageError").textContent = "";
+
+      // Validate name
+      if (name === "") {
+        document.getElementById("nameError").textContent = "Name is required";
+        isValid = false;
+      }
+
+      // Validate email
+      if (email === "") {
+        document.getElementById("emailError").textContent = "Email is required";
+        isValid = false;
+      }
+
+      // Validate message
+      if (message === "") {
+        document.getElementById("messageError").textContent = "Feedback is required";
+        isValid = false;
+      }
+
+      if (isValid) {
+        alert(`Thanks ${name}! Your feedback is submitted.`);
+        // Optionally clear form:
+        // document.getElementById("contactForm").reset();
+      }
+    });
+  </script>
+
+</body>
+</html>

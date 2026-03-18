@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>praticing web development</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <style>
+            body {
+                background: linear-gradient(90deg, rgba(0,183,255,0.46), rgba(0,128,255,0.18));
+                font-family: 'Segoe UI ',Arial,sans-serif;
+                margin: 0;
+            }
+
+            #header
+            {
+                display: flex;
+                align-items: center;
+                gap:20px;
+                background-color: rgba(255, 0, 234, 0);
+                box-shadow: 0 4px 12px rgba(255, 0, 166, 0.256);
+                margin : 20px;
+                padding : 10px 20px;
+                border-bottom: #eeeeee 2px solid;
+                justify-content: space-between;
+                 
+            }
+
+            .nav-group {
+                display: flex;
+                align-items:center;
+                gap: 24px;
+            }
+
+            .logo {
+
+            font-size: 1.15rem;
+            color: #222;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: color 0.2s;
+            }
+
+            .logo i{
+                color: #d2196c;
+                font-size : 1.3em;
+            }
+            
+            .logo:hover{
+                color: white;
+            }
+
+            #nik {
+                display: flex;
+                align-items:center;
+                margin-left: auto; 
+                
+            }
+
+            #nik img {
+                margin-left: 20px;
+                border-radius:50%;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                border: 2px solid white;
+                width:60px;
+                height:60px;
+                object-fit :cover;
+                background: #eee;
+            }
+
+
+            @media (max-width: 600px) {
+    #header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 40px;
+    }
+    #nik {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+}
+         .logo1 {
+            font-size:3em;
+            color:#9ed219;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            text-align:center;
+            flex: 1;
+          
+         }
+
+        </style>
+    </head>
+    <body>
+        <div id="header">
+
+            <div class="nav-group">
+
+
+            <div class="logo">
+               <i class="fa-solid fa-house"></i> Home
+            </div>
+
+            <div class="logo">
+               <i class="fa fa-bars"></i> Menu
+            </div>
+             </div>
+
+             <div class="logo1">
+                <i> Welcome </i>
+             </div>
+
+            
+            <div id="nik">
+                <img src="Nikhil.jpg" alt="Nikihl image" width="50" height="50">
+            </div>
+
+           
+            </div>
+    
+    </body>
+</html>
+

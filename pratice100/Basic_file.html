@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="file1.css">
+    <script>
+
+      function toggleProjects()
+       {
+        const section = document.getElementById("projects-desc");
+        section.style.display = (section.style.display === "none" || section.style.display === "") ? "block" : "none";
+      }
+
+      function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+      }
+
+      function details()
+      {
+        alert("for any quries please contact us ");
+      }
+
+      function changetext()
+      {
+        const nik =  document.getElementById("mypara");
+
+        if (nik.innerHTML.trim() === "fell free to ask any questions right away . and thank you for visiting my page")
+      {
+        nik.innerHTML = "thank you for visinting my page"; 
+
+      }
+      else
+      {
+        nik.innerHTML = "fell free to ask any questions right away . and thank you for visiting my page";
+      }
+    }
+
+         function toggleobox()
+         {
+        const box = document.getElementById("box");
+
+        if (box.style.display === "none")
+         {
+          box.style.display = "block";
+         }
+
+        else
+
+           {
+
+            box.style.display= "none";
+          }
+        }
+
+        function DarkMode()
+        {
+          document.body.classList.toggle('dark');
+
+        }
+
+    </script>
+</head>
+<body>
+
+    <h1>Hello, I'm Nik 👋</h1>
+
+    <img src="Nikhil.jpg" alt="Nik's Photo" style="width: 400px; height: auto;">
+
+    <p>Welcome to my portfolio webpage!</p>
+
+    <h2>About Me</h2>
+    <p>I am learning web development and building cool stuff with HTML, CSS, and JavaScript.</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript (Basic)</li>
+        <li>Java Backend (Learning)</li>
+    </ul>
+
+    <h2 id="projects-title">Projects</h2>
+
+    <button onclick="toggleProjects()">Toggle Projects Section</button>
+
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+    <p id="projects-desc">I created this personal portfolio using basic HTML and CSS.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nik@example.com">nik@example.com</a></p>
+
+    <button onclick="details()"> Customer Support </button>
+
+    <p id = "mypara" > fell free to ask any questions right away . and thank you for visiting my page  </p>
+    <button onclick="changetext()"> change text </button>
+    
+    <button onclick="toggleobox()"> i am toggel box </button>
+    <div id ="box" style="display: none;"> I'm visible now </div>
+
+    <button onclick="DarkMode()">  dark mode </button>
+
+    
+      
+    
+</body>
+</html>
+
+
+Perfect, Nik! 👌
+Since you're confident with HTML, CSS, and now understood why JavaScript was used, let's continue with the next required step for your portfolio site — Step 3: Project Cards Layout with CSS Grid or Flexbox.
+

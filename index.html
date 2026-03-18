@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="ex.js"></script>
+
+<script>
+    
+document.addEventListener("DOMContentLoaded", () => {
+    const internal_button = document.getElementById("internal-button");
+    const output = document.getElementById("output");
+
+    if (internal_button && output) {
+        internal_button.addEventListener("click", () => {
+            const now = new Date().toLocaleDateString();
+            const msg = [
+                "This is Nikhil",
+                "These messages come from the external js file",
+                "Have a nice day!"
+            ];
+            output.textContent = "Internal button clicked " + now;
+        });
+    }
+});
+
+function internal_button1(){
+    document.getElementById("output1").innerHTML = "This is from internal button function";
+}
+
+function check_eligibility(){
+    let name = prompt("Enter your name:");
+    let age = prompt("Enter your age:");
+    age = Number(age);
+
+    if (age >= 18) {
+        alert("You are eligible for voting");
+    } else {
+        alert("You are not eligible for voting");
+    }
+}
+
+function external_button1() {
+    document.getElementById("output1").innerHTML = "This is from external button function";
+}
+
+function confirmation() {
+   let like = confirm("Do you like java script");
+
+   if(like){
+    alert("Great you have interest in java script");
+   }
+   else{
+   document.getElementById("output2").innerHTML = " Sorry to hear that you don't like java script";
+   }
+}
+
+ function useInputBox() {
+      let value = document.getElementById("name").value;
+      document.getElementById("result").innerHTML = "You typed: " + value;
+    }
+</script>
+
+</head>
+<body> 
+
+    <h1> Inernal and External js</h1>
+    <button id="internal-button"> Internal button</button>
+    <button id="external-button"> External button</button><br><br>
+
+    <div id="output"> </div><br><br>
+
+        <button onclick="internal_button1()"> Internal button</button>
+
+          <button onclick="external_button1()"> External button</button>
+
+    <p id="output1"> </p><br><br>
+
+    <h2> Voter eligibilty check</h2>
+    <button onclick=check_eligibility()> Check Eligibilty </button> <br> <br>
+
+    <button onclick="confirmation()"> Confirmation Button</button>
+    <p id="output2"> </p><br><br>
+
+    <input type="text" id="name" placeholder="Type something...">
+       <button onclick="useInputBox()">Submit</button>
+  <p id="result"></p>
+
+
+
+
+
+</body>
+</html>

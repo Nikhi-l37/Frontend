@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Object Example</title>
+</head>
+<body>
+  <h2>Math Object Demo</h2>
+  <button onclick="showConstants()">Show Constants</button>
+  <button onclick="useMath()">Use Math Methods</button>
+  <p id="output"></p>
+
+  <script>
+    function showConstants() {
+      let info = `
+        PI = ${Math.PI}<br>
+        E = ${Math.E}<br>
+        √2 = ${Math.SQRT2}<br>
+        log₂(e) = ${Math.LOG2E}
+      `;
+      document.getElementById("output").innerHTML = info;
+    }
+
+    function useMath() {
+      let result = `
+        abs(-5) = ${Math.abs(-5)}<br>
+        pow(2,5) = ${Math.pow(2,5)}<br>
+        sqrt(49) = ${Math.sqrt(49)}<br>
+        round(4.6) = ${Math.round(4.6)}<br>
+        random() = ${Math.random()}
+      `;
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</body>
+</html>

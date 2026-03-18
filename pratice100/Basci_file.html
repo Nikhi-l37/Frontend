@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+         <meta charset="UTF-8">
+        <title> These is adding a contact from </title>
+        <link rel="stylesheet" href="file.css">
+
+        <script>
+            function checkname()
+            {
+                const input = document.getElementById("username").value.trim();
+                if (input === "")
+            {
+                alert("please enter your name");
+                return false;
+            }
+            else{
+
+                alert("Hello" +input + " !")
+                return false;
+
+            }
+            }
+
+        </script>
+
+    </head>    
+            
+
+<body>
+   
+    <h1>
+        These is contact form 
+    </h1>
+
+    <form id ="nameform" onsubmit="return checkname()">
+
+        <label for = "username "> Enter your name : </label>
+        <input type="text" id="username" name="username"  required/>
+
+        
+        <label for = "email"> Enter your email:  </label>
+        <input type="email" id = "email"  name="email" required/>
+
+        <label for = "message">Give  Feedback : </label>
+        <input type="text" id="message" name="message" required/>
+
+
+        <button type="submit"> submit </button>
+
+    </form>
+
+
+</body>
+</html>
